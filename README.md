@@ -1,166 +1,47 @@
-<!-- ============================================================ -->
-<!--  README de profil GitHub — version PRO (privacy-safe)        -->
-<!--                                                              -->
-<!--  À PERSONNALISER :                                           -->
-<!--   - TON_LINKEDIN  -> ton identifiant LinkedIn                -->
-<!--   - le mailto:    -> ton email (optionnel)                   -->
-<!--   - le portfolio  -> ton URL                                 -->
-<!-- ============================================================ -->
+<img src="images/banniere.webp" width="100%" alt="Animation en pixel art : une journée de Mehdi au bord de la mer, entre la photo, la station météo, le FabLab, la peinture, le code la nuit et une sortie à vélo à l'aube">
 
-<!-- ====================== HEADER ANIMÉ ======================== -->
-<div align="center">
+Élève ingénieur en électronique et systèmes embarqués à Polytech Nice Sophia, et responsable d'un FabLab à l'Université Côte d'Azur. Je fabrique des objets électroniques : je dessine les pièces, je soude les cartes et j'écris le code qui les fait marcher.
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=28&duration=3500&pause=800&color=58A6FF&center=true&vCenter=true&width=720&lines=Embedded+%26+IoT+Engineer;ESP32+%E2%80%A2+STM32+%E2%80%A2+IoT;MQTT+%E2%80%A2+Home+Automation+%E2%80%A2+Self-hosted;Cybersecurity+enthusiast+%E2%80%A2+CTF+player" alt="typing header" />
+[Portfolio](https://mmsa.app) · [CV](https://mmsa.app/cv) · [LinkedIn](https://www.linkedin.com/in/mehdi-mamdouh/) · [mastr00@proton.me](mailto:mastr00@proton.me)
 
-<br/>
+## TrailNav
 
-<img src="https://img.shields.io/badge/Focus-Embedded%20%26%20IoT-58A6FF?style=flat-square&labelColor=0D1117" alt="focus" />
-<img src="https://komarev.com/ghpvc/?username=Mastr00&style=flat-square&color=58A6FF&label=Profile+views" alt="views" />
+<a href="https://github.com/Mastr00/trail_GPS"><img align="right" width="300" src="images/trailnav.jpg" alt="Le TrailNav posé sur une table"></a>
 
-</div>
+Un compteur GPS pour le vélo et le trail, construit autour d'un ESP32-S3. Il affiche des cartes OpenStreetMap et des traces GPX depuis une carte microSD, sans connexion.
 
-<br/>
+Il donne aussi la vitesse, le cap, l'altitude et la météo du moment, et sert de niveau à bulle.
 
-<!-- ========================= ABOUT ============================ -->
-<!-- Volontairement générique : aucune donnée géolocalisable ni   -->
-<!-- détail d'infrastructure perso (principe de moindre exposition). -->
-## 🧭 About
+[Voir le code](https://github.com/Mastr00/trail_GPS) · [Lire la fiche](https://mmsa.app/projects/trail-gps)
 
-```yaml
-role:         "Étudiant en informatique - Embedded & IoT"
-domaine:      ["Systèmes embarqués", "IoT", "Cybersécurité"]
-en_ce_moment: "Firmware ESP32-C6 · domotique self-hosted"
-j_apprends:   ["STM32", "Sécurité offensive"]
-me_contacter: "voir les liens en bas de page"
-```
+<br clear="both">
 
-<br/>
+## IA-Cam
 
-<!-- ========================= STACK ============================ -->
-## 🧰 Stack technique
+<a href="https://github.com/Mastr00/IA-Cam"><img align="right" width="300" src="images/ia-cam.jpg" alt="La caméra IA-Cam sur son support motorisé"></a>
 
-<table>
-<tr>
-<td valign="top" width="50%">
+Une caméra qui tourne pour garder un visage dans le cadre. Un ESP32-CAM envoie la vidéo à un ordinateur, OpenCV y repère le visage, et un second ESP32 oriente les deux servomoteurs.
 
-**Embarqué & langages**
+[Voir le code](https://github.com/Mastr00/IA-Cam) · [Lire la fiche](https://mmsa.app/projects/ia-cam)
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![STM32](https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white)
-![PlatformIO](https://img.shields.io/badge/PlatformIO-FF7F00?style=flat-square&logo=platformio&logoColor=white)
+<br clear="both">
 
-</td>
-<td valign="top" width="50%">
+## Station météo
 
-**IoT & infra**
+<a href="https://github.com/Mastr00/wether"><img align="right" width="300" src="images/station-meteo.jpg" alt="Le prototype de la station météo"></a>
 
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white)
-![Home Assistant](https://img.shields.io/badge/Home%20Assistant-41BDF5?style=flat-square&logo=homeassistant&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Zigbee](https://img.shields.io/badge/Zigbee-EB0443?style=flat-square&logo=zigbee&logoColor=white)
+Une station sur ESP32-S3 qui mesure la température, l'humidité, la pression, la lumière et la qualité de l'air. Un radar détecte aussi les présences.
 
-</td>
-</tr>
-<tr>
-<td valign="top">
+Les mesures s'affichent sur son écran et sur une page web. Elles arrivent dans Home Assistant par MQTT.
 
-**Sécurité & système**
+[Voir le code](https://github.com/Mastr00/wether) · [Lire la fiche](https://mmsa.app/projects/esp32-weather)
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Kali](https://img.shields.io/badge/Kali-557C94?style=flat-square&logo=kalilinux&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+<br clear="both">
 
-</td>
-<td valign="top">
+## Aussi
 
-**Outils**
+<img align="right" width="260" src="images/fall-guard.jpg" alt="La carte électronique de Fall Guard dans son boîtier">
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Fusion 360](https://img.shields.io/badge/Fusion%20360-FF6600?style=flat-square&logo=autodesk&logoColor=white)
+[Fall Guard](https://github.com/Mastr00/Fall_guard), un prototype qui détecte une chute et peut envoyer une alerte avec la position GPS. Un [radar lidar](https://github.com/Mastr00/lidar_radar) de 8 × 8 zones, visible en direct dans le navigateur. La [Table des Brumes](https://mastr00.github.io/table-des-brumes/), une table de jeu de rôle en 3D. Le [site de l'AEM Nice-PACA](https://aemnicepaca.com), l'association des étudiants marocains.
 
-</td>
-</tr>
-</table>
-
-<br/>
-
-## 🛰️ Projets phares
-
-<!-- Vrais repos. Descriptions à ajuster si besoin (déduites du nom). -->
-<table>
-<tr>
-<td valign="top" width="50%">
-
-### 🚨 [Fall_guard](https://github.com/Mastr00/Fall_guard)
-Détecteur de chute — projet d'électronique & communication sans fil.
-`C++`
-
-</td>
-<td valign="top" width="50%">
-
-### 📡 [lidar_radar](https://github.com/Mastr00/lidar_radar)
-Détection de distance / présence par lidar & radar.
-`C++`
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### 🛰️ [trail_GPS](https://github.com/Mastr00/trail_GPS)
-Suivi de parcours / tracé par GPS.
-`C++`
-
-</td>
-<td valign="top">
-
-### 📷 [IA-Cam](https://github.com/Mastr00/IA-Cam)
-Caméra embarquée avec traitement d'image.
-`C`
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### 🌦️ [wether](https://github.com/Mastr00/wether)
-Station / application météo.
-`C++`
-
-</td>
-<td valign="top">
-
-### 🌐 [mon-site-perso](https://github.com/Mastr00/mon-site-perso)
-Mon portfolio personnel.
-`TypeScript`
-
-</td>
-</tr>
-</table>
-
-<!-- ======================== STATS ============================= -->
-## 📊 Activité
-
-<!-- ===== Animation snake : générée par le workflow snake.yml ==== -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mastr00/Mastr00/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mastr00/Mastr00/output/github-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/Mastr00/Mastr00/output/github-snake.svg" />
-</picture>
-
-<br/>
-
-<!-- ======================== CONTACT =========================== -->
-## 🤝 Contact
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/mehdi-mamdouh/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin" /></a>
-<a href="https://mmsa.app"><img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=white" alt="portfolio" /></a>
-<a href="mailto:mastr00@proton.me"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="email" /></a>
-
-</div>
+Je travaille surtout en C, C++, Python et TypeScript. Au FabLab, je passe de Fusion 360 à l'impression 3D, à la CNC et à la découpe laser. Le reste du temps, je fais du vélo, de la photo et de la peinture.
